@@ -1,8 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #f8f8f8;
   --foreground: #171717;
+  --color-primary: #FF3131;
+  --font-color: #696969;
+  --color-primary-dark: #cd1d1d;
+  --color-primary-light: #cd1d1d;
+  --border-color: #dbdbdb;
+  --font-light: #e0e0e0;
+   --font-light-thin: #acacac;
 }
 
 @theme inline {
@@ -19,8 +26,22 @@
   }
 }
 
+@font-face {
+  font-family: Monserret;
+  src: url('/fonts/Montserrat-Medium.ttf');
+}
+
+@font-face {
+  font-family: Inter;
+  src: url('/fonts/Inter_24pt-Medium.ttf');
+}
+
+.font-monserret {
+  font-family: Monserret;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Inter;
 }
